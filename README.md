@@ -7,7 +7,7 @@ This project is an E-Commerce Sales Dashboard created using Microsoft Excel as p
 The dashboard provides an overview of sales performance, profitability, monthly sales trends and product category analysis.
 
 ## Dashboard Preview
-E-Commerce-Sales-Dashboard.png
+![E-Commerce Sales Dashboard](E-Commerce-Sales-Dashboard.png)
 ## Key Performance Indicators (KPIs)
 
 The dashboard highlights six key business metrics:
